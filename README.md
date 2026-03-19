@@ -133,12 +133,6 @@ I specialize in:
 
 ---
 
-## 📈 GitHub Stats
-
-![David's GitHub stats](https://github-readme-stats.vercel.app/api?username=DavidDev998&show_icons=true&theme=github_dark)
-
----
-
 ## 🎯 Let's Work Together
 
 I'm open to:
