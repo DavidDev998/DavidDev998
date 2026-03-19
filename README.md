@@ -11,7 +11,7 @@
 
 ---
 
-# 🇧🇷 Versão em Português
+# Versão em Português
 
 ## 🧠 Sobre mim
 
